@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ivory: #faf9f6;
+  --color-paper: #ffffff;
+  --color-obsidian: #111110;
+  --color-charcoal: #2a2927;
+  --color-muted: #6b6863;
+  --color-hairline: #e5e2dc;
+  --color-stone-soft: #f2efe9;
+  --color-bronze: #9a7b4f;
+  --color-bronze-dark: #7d613a;
+  --font-sans: var(--font-sans-loaded), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-serif: var(--font-serif-loaded), "Cormorant Garamond", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #faf9f6;
+  color: #111110;
+}
+
+body {
+  background-color: #faf9f6;
+  color: #111110;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Luxury button & input baseline helpers */
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 bg-[#111110] text-white px-6 py-3 text-xs font-medium uppercase tracking-[0.16em] transition hover:bg-[#2a2927] disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 border border-[#111110] bg-transparent text-[#111110] px-6 py-3 text-xs font-medium uppercase tracking-[0.16em] transition hover:bg-[#111110] hover:text-white disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 border border-[#e5e2dc] bg-white text-[#111110] px-4 py-2.5 text-xs font-medium uppercase tracking-[0.12em] transition hover:border-[#111110] disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer;
+}
+
+.field-input {
+  @apply w-full border border-[#e5e2dc] bg-white px-3.5 py-2.5 text-sm text-[#111110] placeholder:text-[#9c9890] focus:border-[#111110] focus:outline-none transition;
+}
+
+.field-label {
+  @apply block text-[11px] font-medium uppercase tracking-[0.14em] text-[#6b6863] mb-1.5;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
